@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amanda Fujinohara • Arquitetura e Interiores</title>
+  <meta name="description" content="Arquitetura contemporânea com alma e sofisticação. Projetos residenciais e comerciais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --burgundy:#8A1C1C;
+      --burgundy-dark:#701616;
+      --gold:#C1A24E;
+      --bg:#ffffff;
+      --text:#111827;
+      --muted:#6b7280;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans',sans-serif;color:var(--text);background:var(--bg);}
+    .container{max-width:1080px;margin:0 auto;padding:0 24px}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--burgundy);color:#fff;border:none;border-radius:12px;padding:.9rem 1.1rem;font-weight:600;cursor:pointer;text-decoration:none}
+    .btn:hover{background:var(--burgundy-dark)}
+    .chip{display:inline-block;background:var(--burgundy);color:#fff;border-radius:999px;padding:.25rem .6rem;font-size:.75rem}
+    header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid #eee}
+    header .row{display:flex;justify-content:space-between;align-items:center;padding:.9rem 0}
+    header img.logo{height:40px}
+    header a{color:#111827;text-decoration:none;font-size:.9rem;padding:.4rem .6rem;border-radius:8px}
+    header a:hover{color:var(--burgundy)}
+    h1{font-size:clamp(32px,4.5vw,48px);line-height:1.1;margin:1rem 0;color:var(--gold)}
+    h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 .5rem}
+    p.lead{color:#374151;max-width:620px}
+    .muted{color:#6b7280}
+    /* hero */
+    section.hero{padding:64px 0 40px}
+    .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px}
+    .card-img{border-radius:24px;overflow:hidden;box-shadow:0 25px 50px rgba(0,0,0,.1)}
+    .card-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;display:block}
+    /* sections */
+    section{padding:56px 0}
+    .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .feature{border:1px solid #eee;border-radius:16px;padding:18px}
+    .feature h3{margin:.4rem 0;font-size:1rem}
+    .portfolio{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+    .card{border:1px solid #eee;border-radius:16px;overflow:hidden}
+    .card .thumb{aspect-ratio:4/3;overflow:hidden}
+    .card .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+    .card:hover .thumb img{transform:scale(1.04)}
+    .card .body{padding:14px}
+    /* cta */
+    .cta{border:1px solid #eee;background:rgba(255,255,255,.9);border-radius:24px;padding:24px;box-shadow:0 15px 35px rgba(0,0,0,.06)}
+    form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    input,textarea{width:100%;border:1px solid #e5e7eb;border-radius:12px;padding:.8rem;font:inherit}
+    textarea{min-height:140px;resize:vertical}
+    /* footer */
+    footer{background:var(--burgundy);color:#fff}
+    footer a{color:#fff;text-decoration:none}
+    footer a:hover{color:var(--gold)}
+    footer .bottom{border-top:1px solid rgba(193,162,78,.4);padding:18px 0;color:#e5e7eb;text-align:center;font-size:.8rem}
+    @media (max-width:960px){
+      .hero .grid{grid-template-columns:1fr}
+      .grid-4{grid-template-columns:repeat(2,1fr)}
+      .portfolio{grid-template-columns:repeat(2,1fr)}
+      form .row{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container row">
+      <div style="display:flex;align-items:center;gap:12px">
+        <img class="logo" src="logo-amanda.png" alt="Logo Amanda Fujinohara">
+        <strong style="letter-spacing:.3px;color:var(--gold)">Amanda Fujinohara • Arquitetura</strong>
+      </div>
+      <nav class="hide-mobile">
+        <a href="#portfolio">Portfólio</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a class="btn" href="https://wa.me/5517991040302?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20arquitetura" target="_blank" rel="noreferrer">Fale no WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero">
+      <div class="grid">
+        <div>
+          <span class="chip">Arquitetura • Interiores • Obra</span>
+          <h1>Arquitetura contemporânea com alma e sofisticação.</h1>
+          <p class="lead">Projetos residenciais e comerciais que unem estética, conforto e eficiência. Do conceito ao último detalhe — você acompanha cada etapa com clareza.</p>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px">
+            <a class="btn" href="#contato">Solicitar proposta</a>
+            <a href="#portfolio" style="color:var(--burgundy);font-weight:600">Ver portfólio</a>
+            <span class="muted">+80 obras entregues</span>
+          </div>
+          <div style="display:flex;gap:18px;margin-top:24px;color:#4b5563;font-size:.95rem;flex-wrap:wrap">
+            <div>📍 Atende SP • Online Brasil</div>
+            <div>📞 (17) 99104-0302</div>
+            <div>✉️ contato@amandafujinohara.com</div>
+          </div>
+        </div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1600&auto=format&fit=crop" alt="Projeto de interiores — sala contemporânea">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="container">
+      <h2>Serviços</h2>
+      <p class="muted">Soluções completas: estudo preliminar, projeto legal, executivo, interiores e acompanhamento de obra.</p>
+      <div class="grid-4" style="margin-top:18px">
+        <div class="feature"><h3>Projetos Sob Medida</h3><p class="muted">Arquitetura autoral com foco em funcionalidade, estética e viabilidade.</p></div>
+        <div class="feature"><h3>Interiores</h3><p class="muted">Ambientes que traduzem sua personalidade e otimizam o dia a dia.</p></div>
+        <div class="feature"><h3>Residencial & Comercial</h3><p class="muted">Da casa dos sonhos ao espaço de negócios — do conceito à obra.</p></div>
+        <div class="feature"><h3>Experiência Fluida</h3><p class="muted">Acompanhamento próximo, cronograma claro e decisões com segurança.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container">
+      <h2>Portfólio em Destaque</h2>
+      <p class="muted">Uma seleção de projetos que refletem cuidado com materiais, luz e proporções.</p>
+      <div class="portfolio" style="margin-top:18px">
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop" alt="Apartamento Jardim Europa"></div>
+          <div class="body"><strong>Apartamento Jardim Europa</strong></div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1600&auto=format&fit=crop" alt="Residência Alto da Serra"></div>
+          <div class="body"><strong>Residência Alto da Serra</strong></div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1600&auto=format&fit=crop" alt="Café Minimal"></div>
+          <div class="body"><strong>Café Minimal</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="container">
+      <h2>Sobre Amanda</h2>
+      <p class="muted">Arquiteta e urbanista, apaixonada por criar espaços que acolhem e inspiram. Une linguagem contemporânea a soluções atemporais, sempre com atenção à luz natural, à escolha de materiais e ao conforto.</p>
+      <ul class="muted" style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;list-style:none;padding:0;margin-top:12px">
+        <li>✔ +8 anos de experiência</li>
+        <li>✔ +80 obras e reformas</li>
+        <li>✔ Projetos 100% personalizados</li>
+        <li>✔ Acompanhamento de obra opcional</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <div class="cta">
+        <div class="container" style="padding:0">
+          <div style="display:grid;gap:20px;grid-template-columns:1.1fr .9fr;align-items:center">
+            <div>
+              <h2>Vamos desenhar seu espaço?</h2>
+              <p class="muted">Envie sua ideia e receba uma proposta com prazos, escopo e investimento.</p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px" class="muted">
+                <span>📞 (17) 99104-0302</span>
+                <a href="https://instagram.com/arq.amandafujinohara" target="_blank" rel="noreferrer">📷 @arq.amandafujinohara</a>
+                <span>✉️ contato@amandafujinohara.com</span>
+              </div>
+            </div>
+            <form id="lead-form">
+              <div class="row">
+                <input name="name" placeholder="Seu nome" required>
+                <input type="email" name="email" placeholder="Seu e-mail" required>
+              </div>
+              <input name="phone" placeholder="WhatsApp (opcional)" style="margin-top:12px">
+              <textarea name="message" placeholder="Conte um pouco sobre o projeto" required style="margin-top:12px"></textarea>
+              <div style="display:flex;justify-content:space-between;color:#6b7280;font-size:.8rem;margin:.4rem 0 12px">
+                <span>Retorno em até 1 dia útil.</span>
+                <span>Se preferir, chame no WhatsApp.</span>
+              </div>
+              <button class="btn" type="submit" style="width:100%">Solicitar proposta</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="padding:22px 24px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:12px">
+        <img class="logo" src="logo-amanda.png" alt="Logo Amanda Fujinohara" style="height:40px">
+        <div>
+          <div style="font-weight:600">Amanda Fujinohara</div>
+          <div style="font-size:.85rem;color:#e9e9e9">Arquitetura & Interiores</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:14px;font-size:.95rem">
+        <a href="#portfolio">Portfólio</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div style="display:flex;gap:14px;font-size:.95rem">
+        <a href="https://wa.me/5517991040302" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="https://instagram.com/arq.amandafujinohara" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="mailto:contato@amandafujinohara.com">E-mail</a>
+      </div>
+    </div>
+    <div class="bottom">© <span id="year"></span> Amanda Fujinohara. Todos os direitos reservados.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Simple mailto handler
+    document.getElementById('lead-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const name = encodeURIComponent(data.get('name')||'');
+      const email = encodeURIComponent(data.get('email')||'');
+      const phone = encodeURIComponent(data.get('phone')||'');
+      const message = encodeURIComponent(data.get('message')||'');
+      const body = `Nome: ${name}%0AEmail: ${email}%0AWhatsApp: ${phone}%0A%0AMensagem:%0A${message}`;
+      window.location.href = `mailto:contato@amandafujinohara.com?subject=Novo%20contato%20pelo%20site&body=${body}`;
+    });
+  </script>
+</body>
+</html>
